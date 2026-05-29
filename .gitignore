@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+cifar/
+.conda/
+
+# Data and model outputs
+data/
+pth/
+*.pth
+*.pt
+*.ckpt
+
+# Logs and experiment outputs
+runs/
+logs/
+*.log
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
